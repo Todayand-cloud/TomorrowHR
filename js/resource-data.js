@@ -145,18 +145,51 @@ window.LAW_DATA.upcomingLaws = [
 window.LAW_DATA.noticesMeta = {
   "sourcePortal": "https://www.moel.go.kr/info/lawinfo/lawmaking/list.do",
   "note": "고용노동부 「입법·행정예고」 게시판을 기준일 기준으로 자동 수집한 결과입니다.",
-  "fetchedAt": "2026-12-14T11:12:38",
-  "baseDate": "2026-12-14"
+  "fetchedAt": "2026-12-17T03:40:00",
+  "baseDate": "2026-12-17"
 };
 
 window.LAW_DATA.notices = [
+  {
+    "id": "nt-20261200769",
+    "type": "행정",
+    "title": "고용보험지급사무규정일부개정안 행정예고",
+    "dept": "고용보험기획과",
+    "date": "2026-12-17",
+    "views": 121,
+    "summary": "행정예고 · 고용보험기획과",
+    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200769",
+    "bbsSeq": "20261200769"
+  },
+  {
+    "id": "nt-20261200734",
+    "type": "행정",
+    "title": "산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정 일부개정안 행정예고",
+    "dept": "산업안전기준과",
+    "date": "2026-12-16",
+    "views": 1052,
+    "summary": "행정예고 · 산업안전기준과",
+    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200734",
+    "bbsSeq": "20261200734"
+  },
+  {
+    "id": "nt-20261200726",
+    "type": "행정",
+    "title": "가사근로자 사회보험료 지원에 관한 고시 일부개정고시안 행정예고",
+    "dept": "노무제공자지원과",
+    "date": "2026-12-16",
+    "views": 653,
+    "summary": "행정예고 · 노무제공자지원과",
+    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200726",
+    "bbsSeq": "20261200726"
+  },
   {
     "id": "nt-20261200581",
     "type": "행정",
     "title": "현장실무인재 양성을 위한 직업능력개발훈련 운영규정 일부개정안 행정예고",
     "dept": "인적자원개발과",
     "date": "2026-12-11",
-    "views": 1055,
+    "views": 1590,
     "summary": "행정예고 · 인적자원개발과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200581",
     "bbsSeq": "20261200581"
@@ -167,7 +200,7 @@ window.LAW_DATA.notices = [
     "title": "지정직업훈련시설의 인력, 시설·장비 요건 등에 관한 규정 일부개정안 행정예고",
     "dept": "인적자원개발과",
     "date": "2026-12-11",
-    "views": 927,
+    "views": 1421,
     "summary": "행정예고 · 인적자원개발과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200580",
     "bbsSeq": "20261200580"
@@ -178,7 +211,7 @@ window.LAW_DATA.notices = [
     "title": "국민내일배움카드 운영규정 일부개정안 행정예고",
     "dept": "인적자원개발과",
     "date": "2026-12-11",
-    "views": 1235,
+    "views": 2271,
     "summary": "행정예고 · 인적자원개발과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200579",
     "bbsSeq": "20261200579"
@@ -189,7 +222,7 @@ window.LAW_DATA.notices = [
     "title": "(고용노동부)4대 사회보험 민원서류 접수 등에 관한 고시 일부개정안 행정예고",
     "dept": "고용지원실업급여과",
     "date": "2026-12-09",
-    "views": 1780,
+    "views": 2318,
     "summary": "행정예고 · 고용지원실업급여과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200480",
     "bbsSeq": "20261200480"
@@ -200,7 +233,7 @@ window.LAW_DATA.notices = [
     "title": "고용보험료의 지원 대상 및 지원 수준 등에 관한 고시 일부개정안 행정예고",
     "dept": "고용지원실업급여과",
     "date": "2026-12-08",
-    "views": 2187,
+    "views": 3074,
     "summary": "행정예고 · 고용지원실업급여과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200412",
     "bbsSeq": "20261200412"
@@ -211,7 +244,7 @@ window.LAW_DATA.notices = [
     "title": "국가직무능력표준 개발·개선 및 폐지 등에 관한 규정 일부개정안 행정예고",
     "dept": "직업능력평가과",
     "date": "2026-12-04",
-    "views": 2303,
+    "views": 2623,
     "summary": "행정예고 · 직업능력평가과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200234",
     "bbsSeq": "20261200234"
@@ -222,7 +255,7 @@ window.LAW_DATA.notices = [
     "title": "국가직무능력표준 고시 일부개정안 행정예고",
     "dept": "직업능력평가과",
     "date": "2026-12-04",
-    "views": 2507,
+    "views": 2944,
     "summary": "행정예고 · 직업능력평가과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200233",
     "bbsSeq": "20261200233"
@@ -233,7 +266,7 @@ window.LAW_DATA.notices = [
     "title": "장애인 취업지원 업무처리 규정 일부개정(안) 행정예고",
     "dept": "장애인고용과",
     "date": "2026-11-30",
-    "views": 2872,
+    "views": 3217,
     "summary": "행정예고 · 장애인고용과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261101056",
     "bbsSeq": "20261101056"
@@ -244,7 +277,7 @@ window.LAW_DATA.notices = [
     "title": "과정평가형 자격 지원단의 구성 및 운영에 관한 규정 일부개정안 행정예고",
     "dept": "직업능력평가과",
     "date": "2026-11-30",
-    "views": 2272,
+    "views": 2480,
     "summary": "행정예고 · 직업능력평가과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100993",
     "bbsSeq": "20261100993"
@@ -255,7 +288,7 @@ window.LAW_DATA.notices = [
     "title": "기업자격 정부인정 규정 일부개정안 행정예고",
     "dept": "직업능력평가과",
     "date": "2026-11-30",
-    "views": 2471,
+    "views": 2679,
     "summary": "행정예고 · 직업능력평가과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100992",
     "bbsSeq": "20261100992"
@@ -266,7 +299,7 @@ window.LAW_DATA.notices = [
     "title": "국가기술자격 정책심의위원회 운영규정 일부개정안 행정예고",
     "dept": "직업능력평가과",
     "date": "2026-11-30",
-    "views": 1977,
+    "views": 2015,
     "summary": "행정예고 · 직업능력평가과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100990",
     "bbsSeq": "20261100990"
@@ -277,7 +310,7 @@ window.LAW_DATA.notices = [
     "title": "안전보건 현황 공시 가이드(안) 행정예고",
     "dept": "산업안전정책과",
     "date": "2026-11-20",
-    "views": 12647,
+    "views": 13366,
     "summary": "행정예고 · 산업안전정책과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100730",
     "bbsSeq": "20261100730"
@@ -288,7 +321,7 @@ window.LAW_DATA.notices = [
     "title": "근로감독관 집무규정(산업안전보건) 전부개정안 행정예고",
     "dept": "안전보건감독기획과",
     "date": "2026-11-17",
-    "views": 6774,
+    "views": 6934,
     "summary": "행정예고 · 안전보건감독기획과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100621",
     "bbsSeq": "20261100621"
@@ -299,7 +332,7 @@ window.LAW_DATA.notices = [
     "title": "근로감독관 집무규정 일부개정안 행정예고",
     "dept": "근로감독기획과",
     "date": "2026-11-16",
-    "views": 4825,
+    "views": 4929,
     "summary": "행정예고 · 근로감독기획과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100581",
     "bbsSeq": "20261100581"
@@ -310,7 +343,7 @@ window.LAW_DATA.notices = [
     "title": "지방노동감독관 집무규정 제정안 행정예고",
     "dept": "근로감독협력과",
     "date": "2026-11-16",
-    "views": 3594,
+    "views": 3647,
     "summary": "행정예고 · 근로감독협력과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100576",
     "bbsSeq": "20261100576"
@@ -321,7 +354,7 @@ window.LAW_DATA.notices = [
     "title": "지방노동감독관 수사규칙 제정안 행정예고",
     "dept": "근로감독협력과",
     "date": "2026-11-16",
-    "views": 2865,
+    "views": 2900,
     "summary": "행정예고 · 근로감독협력과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100575",
     "bbsSeq": "20261100575"
@@ -332,7 +365,7 @@ window.LAW_DATA.notices = [
     "title": "명예산업안전감독관 운영규정 일부개정안 행정예고",
     "dept": "안전보건감독기획과",
     "date": "2026-11-13",
-    "views": 4938,
+    "views": 5030,
     "summary": "행정예고 · 안전보건감독기획과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100432",
     "bbsSeq": "20261100432"
@@ -343,7 +376,7 @@ window.LAW_DATA.notices = [
     "title": "전문기관의 지정 등에 관한 고시(안) 행정예고",
     "dept": "고용서비스정책과",
     "date": "2026-11-13",
-    "views": 2812,
+    "views": 2840,
     "summary": "행정예고 · 고용서비스정책과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100429",
     "bbsSeq": "20261100429"
@@ -354,7 +387,7 @@ window.LAW_DATA.notices = [
     "title": "고용노동부와 그 소속기관 직제 시행규칙 일부개정령(안) 입법예고",
     "dept": "혁신행정담당관",
     "date": "2026-11-12",
-    "views": 2964,
+    "views": 2994,
     "summary": "입법예고 · 혁신행정담당관",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100374",
     "bbsSeq": "20261100374"
@@ -365,7 +398,7 @@ window.LAW_DATA.notices = [
     "title": "산업안전보건업무 수수료 일부개정안 행정예고",
     "dept": "산업안전정책과",
     "date": "2026-11-12",
-    "views": 4407,
+    "views": 4498,
     "summary": "행정예고 · 산업안전정책과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100373",
     "bbsSeq": "20261100373"
@@ -376,42 +409,9 @@ window.LAW_DATA.notices = [
     "title": "산업안전보건법 시행규칙 일부개정령(안) 입법예고",
     "dept": "산업안전정책과",
     "date": "2026-11-12",
-    "views": 6923,
+    "views": 7184,
     "summary": "입법예고 · 산업안전정책과",
     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100364",
     "bbsSeq": "20261100364"
-  },
-  {
-    "id": "nt-20261100363",
-    "type": "입법",
-    "title": "산업안전보건법 시행령 일부개정령(안) 입법예고",
-    "dept": "산업안전정책과",
-    "date": "2026-11-12",
-    "views": 6729,
-    "summary": "입법예고 · 산업안전정책과",
-    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100363",
-    "bbsSeq": "20261100363"
-  },
-  {
-    "id": "nt-20261100113",
-    "type": "입법",
-    "title": "건설근로자의 고용개선 등에 관한 법률 시행령 일부개정령(안) 입법예고",
-    "dept": "지역산업고용정책과",
-    "date": "2026-11-04",
-    "views": 4388,
-    "summary": "입법예고 · 지역산업고용정책과",
-    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100113",
-    "bbsSeq": "20261100113"
-  },
-  {
-    "id": "nt-20261100031",
-    "type": "행정",
-    "title": "출산전후휴가 급여등 상한액 고시 개정안 행정예고",
-    "dept": "고용문화개선정책과",
-    "date": "2026-11-02",
-    "views": 8162,
-    "summary": "행정예고 · 고용문화개선정책과",
-    "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261100031",
-    "bbsSeq": "20261100031"
   }
 ];
